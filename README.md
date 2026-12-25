@@ -11,17 +11,27 @@ Web e PWA hoje, com o app para celular (Capacitor) preparado.
 
 ## Telas
 
-| Página inicial | Painel do personal |
-|---|---|
-| ![Página inicial](imagens/landing.png) | ![Painel](imagens/painel.png) |
+**Página inicial**
 
-| Ficha de treino | App do aluno |
-|---|---|
-| ![Ficha](imagens/ficha.png) | ![App do aluno](imagens/app-aluno.png) |
+![Página inicial](imagens/landing.png)
 
-| Pagamento por Pix | Painel do dono da plataforma |
-|---|---|
-| ![Pagamento](imagens/pagamento.png) | ![Admin](imagens/admin.png) |
+**Planos da plataforma**
+
+![Planos](imagens/planos.png)
+
+**Painel do personal** — alunos ativos, inadimplência, recebimentos e treinos da semana
+
+![Painel](imagens/painel.png)
+
+**Alunos** — situação de pagamento de cada um e importação por planilha
+
+![Alunos](imagens/alunos.png)
+
+**Ficha de treino** — divisões A/B/C, séries, cargas e descanso
+
+![Ficha de treino](imagens/ficha.png)
+
+> Telas com dados fictícios de demonstração.
 
 ---
 
