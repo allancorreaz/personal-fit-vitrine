@@ -13,25 +13,42 @@ Web e PWA hoje, com o app para celular (Capacitor) preparado.
 
 **Página inicial**
 
-![Página inicial](imagens/landing.png)
+![Página inicial](imagens/landing.jpg)
 
-**Planos da plataforma**
+**Painel do personal** — números do mês, primeiros passos guiados e alertas de dor dos alunos
 
-![Planos](imagens/planos.png)
-
-**Painel do personal** — alunos ativos, inadimplência, recebimentos e treinos da semana
-
-![Painel](imagens/painel.png)
+![Painel](imagens/inicio.jpg)
 
 **Alunos** — situação de pagamento de cada um e importação por planilha
 
-![Alunos](imagens/alunos.png)
+![Alunos](imagens/alunos.jpg)
+
+**Ficha do aluno** — treinos feitos (tempo, esforço e o que não deu para fazer), avaliações, controle de peso, anamnese e documentos
+
+![Ficha do aluno](imagens/aluno.jpg)
 
 **Ficha de treino** — divisões A/B/C, séries, cargas e descanso
 
-![Ficha de treino](imagens/ficha.png)
+![Ficha de treino](imagens/ficha.jpg)
 
-> Telas com dados fictícios de demonstração.
+**Biblioteca de exercícios** — mais de 100 exercícios com animação e busca automática num catálogo de 800+
+
+![Biblioteca](imagens/biblioteca.jpg)
+
+**Central de ajuda** — artigos passo a passo, ícone de ajuda em cada tela e tour guiado
+
+![Central de ajuda](imagens/central-ajuda.jpg)
+
+**App do aluno (celular)** — treino do dia, treino com cronômetro e check por exercício, evolução do peso
+
+<p>
+  <img src="imagens/aluno-inicio.jpg" width="200" alt="Início do aluno">
+  <img src="imagens/aluno-treino.jpg" width="200" alt="Treino com cronômetro">
+  <img src="imagens/aluno-evolucao.jpg" width="200" alt="Evolução e peso">
+  <img src="imagens/celular-painel.jpg" width="200" alt="Painel do personal no celular">
+</p>
+
+> Telas com dados fictícios da conta de demonstração. Os prints são gerados automaticamente por um workflow (GitHub Actions + Playwright) que navega no sistema publicado.
 
 ---
 
@@ -40,14 +57,19 @@ Web e PWA hoje, com o app para celular (Capacitor) preparado.
 **Para o personal**
 - Cadastro de alunos, planos (mensal, trimestral, etc.) e situação de cada um: em dia, vencendo, atrasado
 - Fichas de treino (A/B/C…) com biblioteca de exercícios, vídeos e GIFs, e modelos reutilizáveis
-- Avaliações físicas com histórico e evolução
-- Anamnese
+- Avaliações físicas com histórico e evolução, e importação de avaliações coladas do Excel
+- Anamnese (PAR-Q) preenchida pelo aluno ou pelo personal, documentos do aluno (fotos e PDFs) e controle de peso
+- Acompanhamento de cada treino: tempo, esforço, exercícios não feitos com o motivo e **alerta de dor**
+- Logo da consultoria no app do aluno, na página de pagamento e nos e-mails
+- Resumo diário por e-mail
 - Chat com o aluno
 - Relatórios de receita e inadimplência
 - Importação de alunos em lote
 
 **Para o aluno**
-- App (PWA) com a ficha do dia e registro de cada treino
+- App (PWA) com a ficha do dia, cronômetro do treino e check por exercício
+- "Não consegui fazer": motivo rápido (sem tempo, sem aparelho, dor) e se deu para improvisar
+- Registro do próprio peso, com gráfico de evolução
 - Histórico, avaliações e chat com o personal
 - Pagamento por Pix ou cartão recorrente, sem precisar criar conta no meio de pagamento
 
@@ -56,6 +78,11 @@ Web e PWA hoje, com o app para celular (Capacitor) preparado.
 - Assinatura no cartão de crédito com cobrança mensal automática
 - **Baixa automática**: quando o banco confirma o pagamento, o sistema é avisado e marca a cobrança como paga
 - E-mails de cobrança, lembrete e confirmação
+
+**Ajuda dentro do sistema**
+- Central de ajuda com artigo passo a passo de cada módulo, com print da tela
+- Ícone "?" explicando cada bloco e tour guiado na primeira visita
+- Conta de demonstração (personal e aluno) que volta ao original todo dia
 
 **Para o dono da plataforma**
 - Planos de assinatura dos personais (teste grátis, Básico, Pro e Elite) com limite de alunos
@@ -71,6 +98,8 @@ Web e PWA hoje, com o app para celular (Capacitor) preparado.
 - **Dupla verificação nos pagamentos**: o aviso do gateway precisa trazer um token secreto (comparado em tempo constante), e mesmo assim o pagamento é consultado de novo na API antes da baixa
 - **Dados de cartão nunca passam pelo sistema**: o aluno digita o cartão na página segura do Asaas
 - Rotina diária de conferência para recuperar qualquer aviso perdido
+- Cabeçalhos de segurança: Content-Security-Policy, HSTS, X-Frame-Options, nosniff
+- Teste de invasão nas regras do banco (17 de 18 ataques bloqueados de primeira; o restante foi corrigido) e 0 vulnerabilidades no npm audit
 
 ---
 
