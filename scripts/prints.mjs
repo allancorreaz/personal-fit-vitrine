@@ -47,7 +47,7 @@ try {
   // Radar de treino: recorte do quadro com a primeira mensagem pronta aberta
   const radar = p.locator('[data-tour="sumidos"]');
   if (await radar.count()) {
-    await radar.locator("details summary").first().click().catch(() => {});
+    await radar.locator(".radar-msg summary").first().click().catch(() => {});
     await p.waitForTimeout(300);
     await radar.screenshot({ path: `${SAIDA}/radar-treino.jpg`, type: "jpeg", quality: 82 });
     feitos.push("radar-treino");
