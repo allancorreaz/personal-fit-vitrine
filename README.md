@@ -111,5 +111,5 @@ Next.js 16 (App Router, Server Actions) · React 19 · TypeScript · Tailwind CS
 
 ## Autor
 
-**Allan Corrêa** — desenvolvedor de software
+**Allan Correa** — desenvolvedor de software
 GitHub: [@allancorreaz](https://github.com/allancorreaz)

@@ -44,6 +44,14 @@ try {
   const p = await novaPagina(false);
   await entrar(p, "personal");
   await print(p, "/painel", "inicio");
+  // Radar de treino: recorte do quadro com a primeira mensagem pronta aberta
+  const radar = p.locator('[data-tour="sumidos"]');
+  if (await radar.count()) {
+    await radar.locator("details summary").first().click().catch(() => {});
+    await p.waitForTimeout(300);
+    await radar.screenshot({ path: `${SAIDA}/radar-treino.jpg`, type: "jpeg", quality: 82 });
+    feitos.push("radar-treino");
+  }
   await print(p, "/painel/alunos", "alunos");
   const hrefAluno = await p.locator('a[href^="/painel/alunos/"]').filter({ hasText: "Lucas" }).first().getAttribute("href");
   await print(p, hrefAluno, "aluno");
