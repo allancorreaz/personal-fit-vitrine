@@ -19,6 +19,10 @@ Web e PWA hoje, com o app para celular (Capacitor) preparado.
 
 ![Painel](imagens/inicio.jpg)
 
+**Radar de treino** — quem está há 2+ dias sem treinar, com mensagem pronta no tom certo para chamar no chat do app ou no WhatsApp
+
+![Radar de treino](imagens/radar-treino.jpg)
+
 **Alunos** — situação de pagamento de cada um e importação por planilha
 
 ![Alunos](imagens/alunos.jpg)
@@ -59,6 +63,7 @@ Web e PWA hoje, com o app para celular (Capacitor) preparado.
 - Fichas de treino (A/B/C…) com biblioteca de exercícios, vídeos e GIFs, e modelos reutilizáveis
 - Avaliações físicas com histórico e evolução, e importação de avaliações coladas do Excel
 - Anamnese (PAR-Q) preenchida pelo aluno ou pelo personal, documentos do aluno (fotos e PDFs) e controle de peso
+- **Radar de treino**: alunos há 2+ dias sem treinar, com mensagem pronta (chat do app ou WhatsApp) e aviso no resumo diário
 - Acompanhamento de cada treino: tempo, esforço, exercícios não feitos com o motivo e **alerta de dor**
 - Logo da consultoria no app do aluno, na página de pagamento e nos e-mails
 - Resumo diário por e-mail
