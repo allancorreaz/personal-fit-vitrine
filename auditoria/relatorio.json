@@ -1,0 +1,1159 @@
+{
+  "base": "https://personal-fit-six.vercel.app",
+  "data": "2026-12-28T15:38:04.730Z",
+  "celular": [
+    {
+      "nome": "pub-landing",
+      "caminho": "/",
+      "status": 200,
+      "errosConsole": [],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        },
+        {
+          "t": "Personal Fit",
+          "w": 103,
+          "h": 34
+        }
+      ],
+      "nPequenos": 2,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Personal Fit"
+    },
+    {
+      "nome": "pub-entrar",
+      "caminho": "/entrar",
+      "status": 200,
+      "errosConsole": [],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        },
+        {
+          "t": "Personal Fit",
+          "w": 358,
+          "h": 34
+        }
+      ],
+      "nPequenos": 2,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Entrar · Personal Fit"
+    },
+    {
+      "nome": "pub-cadastro",
+      "caminho": "/cadastro",
+      "status": 200,
+      "errosConsole": [],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        }
+      ],
+      "nPequenos": 1,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Criar conta · Personal Fit"
+    },
+    {
+      "nome": "pub-recuperar",
+      "caminho": "/entrar/recuperar",
+      "status": 200,
+      "errosConsole": [],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        }
+      ],
+      "nPequenos": 1,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Recuperar senha · Personal Fit"
+    },
+    {
+      "nome": "pub-privacidade",
+      "caminho": "/privacidade",
+      "status": 404,
+      "errosConsole": [
+        "Failed to load resource: the server responded with a status of 404 ()"
+      ],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        }
+      ],
+      "nPequenos": 1,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Personal Fit"
+    },
+    {
+      "nome": "pub-termos",
+      "caminho": "/termos",
+      "status": 404,
+      "errosConsole": [
+        "Failed to load resource: the server responded with a status of 404 ()"
+      ],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        }
+      ],
+      "nPequenos": 1,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Personal Fit"
+    },
+    {
+      "nome": "pub-cookies",
+      "caminho": "/cookies",
+      "status": 404,
+      "errosConsole": [
+        "Failed to load resource: the server responded with a status of 404 ()"
+      ],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        }
+      ],
+      "nPequenos": 1,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Personal Fit"
+    },
+    {
+      "nome": "pub-404",
+      "caminho": "/pagina-que-nao-existe",
+      "status": 404,
+      "errosConsole": [
+        "Failed to load resource: the server responded with a status of 404 ()"
+      ],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        }
+      ],
+      "nPequenos": 1,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Personal Fit"
+    },
+    {
+      "nome": "personal-painel",
+      "caminho": "/painel",
+      "status": 200,
+      "errosConsole": [],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        },
+        {
+          "t": "Studio Demo Fit",
+          "w": 157,
+          "h": 34
+        },
+        {
+          "t": "?",
+          "w": 28,
+          "h": 28
+        },
+        {
+          "t": "A",
+          "w": 147,
+          "h": 14
+        },
+        {
+          "t": "?",
+          "w": 28,
+          "h": 28
+        },
+        {
+          "t": "A",
+          "w": 147,
+          "h": 14
+        },
+        {
+          "t": "?",
+          "w": 28,
+          "h": 28
+        },
+        {
+          "t": "A",
+          "w": 147,
+          "h": 14
+        },
+        {
+          "t": "?",
+          "w": 28,
+          "h": 28
+        },
+        {
+          "t": "A",
+          "w": 147,
+          "h": 14
+        },
+        {
+          "t": "Ver financeiro →",
+          "w": 92,
+          "h": 19
+        }
+      ],
+      "nPequenos": 11,
+      "fonteMenor16": [
+        {
+          "n": "texto",
+          "f": 14
+        },
+        {
+          "n": "texto",
+          "f": 14
+        },
+        {
+          "n": "texto",
+          "f": 14
+        }
+      ],
+      "imgSemAlt": 0,
+      "titulo": "Painel · Personal Fit"
+    },
+    {
+      "nome": "personal-painel-alunos",
+      "caminho": "/painel/alunos",
+      "status": 200,
+      "errosConsole": [],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        },
+        {
+          "t": "Studio Demo Fit",
+          "w": 157,
+          "h": 34
+        }
+      ],
+      "nPequenos": 2,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Alunos"
+    },
+    {
+      "nome": "personal-painel-alunos-novo",
+      "caminho": "/painel/alunos/novo",
+      "status": 200,
+      "errosConsole": [],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        },
+        {
+          "t": "Studio Demo Fit",
+          "w": 157,
+          "h": 34
+        },
+        {
+          "t": "← Alunos",
+          "w": 358,
+          "h": 20
+        }
+      ],
+      "nPequenos": 3,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Painel · Personal Fit"
+    },
+    {
+      "nome": "personal-painel-treinos",
+      "caminho": "/painel/treinos",
+      "status": 200,
+      "errosConsole": [],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        },
+        {
+          "t": "Studio Demo Fit",
+          "w": 157,
+          "h": 34
+        }
+      ],
+      "nPequenos": 2,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Treinos"
+    },
+    {
+      "nome": "personal-painel-treinos-exercicios",
+      "caminho": "/painel/treinos/exercicios",
+      "status": 200,
+      "errosConsole": [],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        },
+        {
+          "t": "Studio Demo Fit",
+          "w": 157,
+          "h": 34
+        },
+        {
+          "t": "← Treinos",
+          "w": 285,
+          "h": 20
+        }
+      ],
+      "nPequenos": 3,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Exercícios"
+    },
+    {
+      "nome": "personal-painel-financeiro",
+      "caminho": "/painel/financeiro",
+      "status": 200,
+      "errosConsole": [],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        },
+        {
+          "t": "Studio Demo Fit",
+          "w": 157,
+          "h": 34
+        }
+      ],
+      "nPequenos": 2,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Financeiro"
+    },
+    {
+      "nome": "personal-painel-financeiro-planos",
+      "caminho": "/painel/financeiro/planos",
+      "status": 200,
+      "errosConsole": [],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        },
+        {
+          "t": "Studio Demo Fit",
+          "w": 157,
+          "h": 34
+        },
+        {
+          "t": "← Financeiro",
+          "w": 358,
+          "h": 20
+        },
+        {
+          "t": "Consultoria mensal\nR$ 150,00 · Mensal",
+          "w": 320,
+          "h": 21
+        },
+        {
+          "t": "Consultoria semestral\nR$ 720,00 · Semest",
+          "w": 320,
+          "h": 21
+        },
+        {
+          "t": "Consultoria trimestral\nR$ 399,00 · Trime",
+          "w": 320,
+          "h": 21
+        }
+      ],
+      "nPequenos": 6,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Painel · Personal Fit"
+    },
+    {
+      "nome": "personal-painel-mensagens",
+      "caminho": "/painel/mensagens",
+      "status": 200,
+      "errosConsole": [],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        },
+        {
+          "t": "Studio Demo Fit",
+          "w": 157,
+          "h": 34
+        }
+      ],
+      "nPequenos": 2,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Mensagens"
+    },
+    {
+      "nome": "personal-painel-relatorios",
+      "caminho": "/painel/relatorios",
+      "status": 200,
+      "errosConsole": [],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        },
+        {
+          "t": "Studio Demo Fit",
+          "w": 157,
+          "h": 34
+        }
+      ],
+      "nPequenos": 2,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Relatórios"
+    },
+    {
+      "nome": "personal-painel-assinatura",
+      "caminho": "/painel/assinatura",
+      "status": 200,
+      "errosConsole": [],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        },
+        {
+          "t": "Studio Demo Fit",
+          "w": 157,
+          "h": 34
+        }
+      ],
+      "nPequenos": 2,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Assinatura"
+    },
+    {
+      "nome": "personal-painel-configuracoes",
+      "caminho": "/painel/configuracoes",
+      "status": 200,
+      "errosConsole": [],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        },
+        {
+          "t": "Studio Demo Fit",
+          "w": 157,
+          "h": 34
+        },
+        {
+          "t": "?",
+          "w": 28,
+          "h": 28
+        },
+        {
+          "t": "A",
+          "w": 147,
+          "h": 14
+        },
+        {
+          "t": "Trocar senha",
+          "w": 320,
+          "h": 20
+        }
+      ],
+      "nPequenos": 5,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Configurações"
+    },
+    {
+      "nome": "personal-painel-equipe",
+      "caminho": "/painel/equipe",
+      "status": 404,
+      "errosConsole": [
+        "Failed to load resource: the server responded with a status of 404 ()"
+      ],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        }
+      ],
+      "nPequenos": 1,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Personal Fit"
+    },
+    {
+      "nome": "personal-painel-dados",
+      "caminho": "/painel/dados",
+      "status": 404,
+      "errosConsole": [
+        "Failed to load resource: the server responded with a status of 404 ()"
+      ],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        }
+      ],
+      "nPequenos": 1,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Personal Fit"
+    },
+    {
+      "nome": "personal-painel-ajuda",
+      "caminho": "/painel/ajuda",
+      "status": 200,
+      "errosConsole": [],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        },
+        {
+          "t": "Studio Demo Fit",
+          "w": 157,
+          "h": 34
+        }
+      ],
+      "nPequenos": 2,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Central de ajuda"
+    },
+    {
+      "nome": "personal-aluno",
+      "caminho": "/painel/alunos/2baa60b9-7966-4822-9b5c-9f69edaa1f69",
+      "status": 200,
+      "errosConsole": [],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        },
+        {
+          "t": "Studio Demo Fit",
+          "w": 157,
+          "h": 34
+        },
+        {
+          "t": "← Alunos",
+          "w": 358,
+          "h": 20
+        },
+        {
+          "t": "?",
+          "w": 28,
+          "h": 28
+        },
+        {
+          "t": "A",
+          "w": 147,
+          "h": 14
+        },
+        {
+          "t": "?",
+          "w": 28,
+          "h": 28
+        },
+        {
+          "t": "A",
+          "w": 147,
+          "h": 14
+        },
+        {
+          "t": "?",
+          "w": 28,
+          "h": 28
+        },
+        {
+          "t": "A",
+          "w": 147,
+          "h": 14
+        },
+        {
+          "t": "Editar dados",
+          "w": 320,
+          "h": 20
+        }
+      ],
+      "nPequenos": 10,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Painel · Personal Fit"
+    },
+    {
+      "nome": "personal-aluno-anamnese",
+      "caminho": "/painel/alunos/2baa60b9-7966-4822-9b5c-9f69edaa1f69/anamnese",
+      "status": 200,
+      "errosConsole": [],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        },
+        {
+          "t": "Studio Demo Fit",
+          "w": 157,
+          "h": 34
+        },
+        {
+          "t": "← Lucas Demonstração",
+          "w": 358,
+          "h": 20
+        }
+      ],
+      "nPequenos": 3,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Anamnese"
+    },
+    {
+      "nome": "personal-aluno-chat",
+      "caminho": "/painel/alunos/2baa60b9-7966-4822-9b5c-9f69edaa1f69/chat",
+      "status": 200,
+      "errosConsole": [],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        },
+        {
+          "t": "Studio Demo Fit",
+          "w": 157,
+          "h": 34
+        },
+        {
+          "t": "← Lucas Demonstração",
+          "w": 358,
+          "h": 20
+        }
+      ],
+      "nPequenos": 3,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Painel · Personal Fit"
+    },
+    {
+      "nome": "personal-ficha",
+      "caminho": "/painel/treinos/1d8d4b57-4cf0-426f-84e2-1de23a2ca6b7",
+      "status": 200,
+      "errosConsole": [],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        },
+        {
+          "t": "Studio Demo Fit",
+          "w": 157,
+          "h": 34
+        },
+        {
+          "t": "← Treinos",
+          "w": 358,
+          "h": 20
+        },
+        {
+          "t": "Full body\n5 exercícios · editar nome",
+          "w": 320,
+          "h": 20
+        },
+        {
+          "t": "3 × 12 · descanso 60s — editar",
+          "w": 320,
+          "h": 19
+        },
+        {
+          "t": "3 × 12 · descanso 60s — editar",
+          "w": 320,
+          "h": 19
+        },
+        {
+          "t": "3 × 12 · descanso 60s — editar",
+          "w": 320,
+          "h": 19
+        },
+        {
+          "t": "3 × 12 · descanso 60s — editar",
+          "w": 320,
+          "h": 19
+        },
+        {
+          "t": "3 × 12 · descanso 60s — editar",
+          "w": 320,
+          "h": 19
+        },
+        {
+          "t": "Dados da ficha",
+          "w": 320,
+          "h": 20
+        }
+      ],
+      "nPequenos": 10,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Painel · Personal Fit"
+    },
+    {
+      "nome": "aluno-app",
+      "caminho": "/app",
+      "status": 200,
+      "errosConsole": [],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        },
+        {
+          "t": "Studio Demo Fit",
+          "w": 157,
+          "h": 34
+        },
+        {
+          "t": "?",
+          "w": 28,
+          "h": 28
+        },
+        {
+          "t": "A",
+          "w": 147,
+          "h": 14
+        }
+      ],
+      "nPequenos": 4,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Meu treino · Personal Fit"
+    },
+    {
+      "nome": "aluno-app-historico",
+      "caminho": "/app/historico",
+      "status": 200,
+      "errosConsole": [],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        },
+        {
+          "t": "Studio Demo Fit",
+          "w": 157,
+          "h": 34
+        }
+      ],
+      "nPequenos": 2,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Histórico"
+    },
+    {
+      "nome": "aluno-app-evolucao",
+      "caminho": "/app/evolucao",
+      "status": 200,
+      "errosConsole": [],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        },
+        {
+          "t": "Studio Demo Fit",
+          "w": 157,
+          "h": 34
+        }
+      ],
+      "nPequenos": 2,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Evolução"
+    },
+    {
+      "nome": "aluno-app-chat",
+      "caminho": "/app/chat",
+      "status": 200,
+      "errosConsole": [],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        },
+        {
+          "t": "Studio Demo Fit",
+          "w": 157,
+          "h": 34
+        }
+      ],
+      "nPequenos": 2,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Conversa"
+    },
+    {
+      "nome": "aluno-app-pagamentos",
+      "caminho": "/app/pagamentos",
+      "status": 200,
+      "errosConsole": [],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        },
+        {
+          "t": "Studio Demo Fit",
+          "w": 157,
+          "h": 34
+        }
+      ],
+      "nPequenos": 2,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Pagamentos"
+    },
+    {
+      "nome": "aluno-app-perfil",
+      "caminho": "/app/perfil",
+      "status": 200,
+      "errosConsole": [],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        },
+        {
+          "t": "Studio Demo Fit",
+          "w": 157,
+          "h": 34
+        },
+        {
+          "t": "Trocar senha",
+          "w": 320,
+          "h": 20
+        }
+      ],
+      "nPequenos": 3,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Perfil"
+    },
+    {
+      "nome": "aluno-app-ajuda",
+      "caminho": "/app/ajuda",
+      "status": 200,
+      "errosConsole": [],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        },
+        {
+          "t": "Studio Demo Fit",
+          "w": 157,
+          "h": 34
+        }
+      ],
+      "nPequenos": 2,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Central de ajuda"
+    },
+    {
+      "nome": "aluno-treino",
+      "caminho": "/app/treino/917e6641-05ec-475f-b7fd-80f531e69e05",
+      "status": 200,
+      "errosConsole": [],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [
+        {
+          "t": "Pular para o conteúdo",
+          "w": 175,
+          "h": 38
+        },
+        {
+          "t": "Studio Demo Fit",
+          "w": 157,
+          "h": 34
+        },
+        {
+          "t": "← Treinos",
+          "w": 358,
+          "h": 20
+        },
+        {
+          "t": "Ver execução",
+          "w": 320,
+          "h": 19
+        },
+        {
+          "t": "Ver execução",
+          "w": 320,
+          "h": 19
+        },
+        {
+          "t": "Ver execução",
+          "w": 320,
+          "h": 19
+        },
+        {
+          "t": "Ver execução",
+          "w": 320,
+          "h": 19
+        },
+        {
+          "t": "Ver execução",
+          "w": 320,
+          "h": 19
+        }
+      ],
+      "nPequenos": 8,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Meu treino · Personal Fit"
+    }
+  ],
+  "lighthouse": [
+    {
+      "pagina": "/",
+      "performance": 100,
+      "acessibilidade": 100,
+      "boasPraticas": 100,
+      "seo": 100,
+      "LCP_s": 1.77,
+      "CLS": 0,
+      "TBT_ms": 26,
+      "falhas": [
+        "bf-cache"
+      ]
+    },
+    {
+      "pagina": "/entrar",
+      "performance": 99,
+      "acessibilidade": 100,
+      "boasPraticas": 100,
+      "seo": 100,
+      "LCP_s": 2.16,
+      "CLS": 0.002,
+      "TBT_ms": 20,
+      "falhas": [
+        "bf-cache"
+      ]
+    },
+    {
+      "pagina": "/cadastro",
+      "performance": 100,
+      "acessibilidade": 100,
+      "boasPraticas": 96,
+      "seo": 100,
+      "LCP_s": 1.36,
+      "CLS": 0.002,
+      "TBT_ms": 24,
+      "falhas": [
+        "font-size",
+        "bf-cache"
+      ]
+    }
+  ],
+  "cabecalhos": {
+    "content-security-policy": "ok",
+    "strict-transport-security": "ok",
+    "x-frame-options": "ok",
+    "x-content-type-options": "ok",
+    "referrer-policy": "ok",
+    "permissions-policy": "ok",
+    "http_redireciona_https": "308 → https://personal-fit-six.vercel.app/"
+  },
+  "arquivos": [
+    {
+      "caminho": "/.env",
+      "status": 404,
+      "ok": true
+    },
+    {
+      "caminho": "/.env.local",
+      "status": 404,
+      "ok": true
+    },
+    {
+      "caminho": "/.git/config",
+      "status": 404,
+      "ok": true
+    },
+    {
+      "caminho": "/supabase/migrations/20261108000001_base_multi_personal.sql",
+      "status": 404,
+      "ok": true
+    },
+    {
+      "caminho": "/package.json",
+      "status": 404,
+      "ok": true
+    },
+    {
+      "caminho": "/next.config.ts",
+      "status": 404,
+      "ok": true
+    },
+    {
+      "caminho": "/_next/static/chunks/main.js.map",
+      "status": 403,
+      "ok": true
+    }
+  ],
+  "publicas": [
+    {
+      "caminho": "/robots.txt",
+      "status": 404,
+      "tipo": "text/html; charset=utf-8",
+      "inicio": ""
+    },
+    {
+      "caminho": "/sitemap.xml",
+      "status": 404,
+      "tipo": "text/html; charset=utf-8",
+      "inicio": ""
+    },
+    {
+      "caminho": "/manifest.webmanifest",
+      "status": 200,
+      "tipo": "application/manifest+json; charset=utf-8",
+      "inicio": "{\"name\":\"Personal Fit\",\"short_name\":\"Personal Fit\",\"description\":\"Treinos, avaliações e pagamentos da sua consultoria em um só app.\",\"id\":\"/\",\"start_url\":\"/inicio\",\"scope\":\"/\",\"display\":\"standalone\",\"orientation\":\"portrait\",\"background_color\":\"#171717\",\"theme_color\":\"#171717\",\"lang\":\"pt-BR\",\"categories\":[\"health\",\"fitness\",\"business\"],\"shortcuts\":[{\"name\":\"Treino do dia\",\"url\":\"/app\",\"icons\":[{\"sr"
+    },
+    {
+      "caminho": "/opengraph-image",
+      "status": 404,
+      "tipo": "text/html; charset=utf-8",
+      "inicio": ""
+    },
+    {
+      "caminho": "/icon.png",
+      "status": 404,
+      "tipo": "text/html; charset=utf-8",
+      "inicio": ""
+    },
+    {
+      "caminho": "/favicon.ico",
+      "status": 404,
+      "tipo": "text/html; charset=utf-8",
+      "inicio": ""
+    }
+  ],
+  "erros": []
+}
