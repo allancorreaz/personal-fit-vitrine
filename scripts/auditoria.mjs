@@ -8,7 +8,7 @@ const BASE = process.env.BASE_URL || "https://personal-fit-six.vercel.app";
 const SAIDA = "auditoria";
 fs.rmSync(`${SAIDA}/celular`, { recursive: true, force: true });
 fs.mkdirSync(`${SAIDA}/celular`, { recursive: true });
-const rel = { base: BASE, data: new Date().toISOString(), celular: [], lighthouse: [], cabecalhos: {}, arquivos: [], publicas: [], erros: [] };
+const rel = { seguranca: [], base: BASE, data: new Date().toISOString(), celular: [], lighthouse: [], cabecalhos: {}, arquivos: [], publicas: [], erros: [] };
 
 const browser = await chromium.launch();
 async function ctxCelular() {
@@ -56,6 +56,11 @@ try {
 
   const p = await ctxCelular();
   await entrar(p, "personal");
+  // Segurança: personal comum NÃO pode abrir a área do dono
+  for (const c of ["/admin", "/admin/planos", "/admin/personais/00000000-0000-4000-8000-000000000000"]) {
+    const r = await p.goto(BASE + c, { waitUntil: "domcontentloaded" });
+    rel.seguranca.push({ teste: `personal comum abre ${c}`, status: r?.status(), url: p.url().replace(BASE, ""), bloqueado: r?.status() === 404 || !p.url().includes("/admin") });
+  }
   const rotas = ["/painel", "/painel/alunos", "/painel/alunos/novo", "/painel/treinos", "/painel/treinos/exercicios", "/painel/financeiro", "/painel/financeiro/planos", "/painel/mensagens", "/painel/relatorios", "/painel/assinatura", "/painel/configuracoes", "/painel/equipe", "/painel/dados", "/painel/ajuda"];
   for (const c of rotas) await medir(p, c, "personal" + c.replaceAll("/", "-"));
   await p.goto(BASE + "/painel/alunos", { waitUntil: "networkidle" });
@@ -67,6 +72,10 @@ try {
 
   const a = await ctxCelular();
   await entrar(a, "aluno");
+  for (const c of ["/painel", "/painel/financeiro", "/admin"]) {
+    const r = await a.goto(BASE + c, { waitUntil: "domcontentloaded" });
+    rel.seguranca.push({ teste: `aluno abre ${c}`, status: r?.status(), url: a.url().replace(BASE, ""), bloqueado: r?.status() === 404 || !a.url().includes(c) });
+  }
   for (const c of ["/app", "/app/historico", "/app/evolucao", "/app/chat", "/app/pagamentos", "/app/perfil", "/app/ajuda"]) await medir(a, c, "aluno" + c.replaceAll("/", "-"));
   await a.goto(BASE + "/app", { waitUntil: "networkidle" });
   const hTreino = await a.locator('a[href^="/app/treino/"]').first().getAttribute("href").catch(() => null);
@@ -117,6 +126,7 @@ const md = [
   ...rel.lighthouse.map((l) => `| ${l.pagina} | ${l.performance} | ${l.acessibilidade} | ${l.boasPraticas} | ${l.seo} | ${l.LCP_s} | ${l.CLS} |`), "",
   "## Celular (390px)", "| Tela | Status | Rolagem lateral (px) | h1 | Alvos < 40px | Inputs < 16px | Erros console |", "|---|---|---|---|---|---|---|",
   ...rel.celular.map((c) => `| ${c.caminho} | ${c.status} | ${c.larguraExtra} | ${c.h1} | ${c.nPequenos} | ${c.fonteMenor16.length} | ${c.errosConsole.length} |`), "",
+  "## Segurança (acesso indevido deve ser bloqueado)", ...rel.seguranca.map((x) => `- ${x.teste}: ${x.status} → ${x.url} ${x.bloqueado ? "✅ bloqueado" : "❌ ACESSOU"}`), "",
   "## Cabeçalhos", ...Object.entries(rel.cabecalhos).map(([k, v]) => `- ${k}: ${v}`), "",
   "## Arquivos internos (devem estar bloqueados)", ...rel.arquivos.map((a) => `- ${a.caminho}: ${a.status} ${a.ok ? "✅" : "❌"}`), "",
   "## Públicos", ...rel.publicas.map((a) => `- ${a.caminho}: ${a.status} ${a.tipo ?? ""}`), "",
