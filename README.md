@@ -102,6 +102,35 @@ Web e PWA hoje, com o app para celular (Capacitor) preparado.
 
 ---
 
+## Planos (desde 28/12/2026)
+
+| Plano | Mensal | Anual | Alunos | Usuários da equipe |
+|---|---|---|---|---|
+| Inicial | R$ 19,90 | R$ 199,00 | até 8 | 1 |
+| Básico | R$ 34,90 | R$ 349,00 | até 20 | 1 |
+| **Pro** | R$ 59,90 | R$ 599,00 | até 60 | 3 |
+| Elite | R$ 99,90 | R$ 999,00 | ilimitado | 10 |
+
+Todos os recursos em todos os planos; 30 dias grátis sem cartão; desistência em 7 dias com reembolso integral.
+
+## Importar e exportar
+
+- Exporta todos os módulos (alunos, planos, cobranças, fichas, exercícios, sessões, avaliações, anamneses, peso, mensagens e lista de documentos) em **CSV, Excel, JSON e PDF**, ou tudo num **.zip**
+- Importa de **CSV, Excel (.xlsx), JSON ou texto colado** do Excel/Google Planilhas, com mapeamento de colunas sugerido (reconhece as colunas mais comuns de outros apps), prévia, validação linha a linha, opção de pular duplicados e relatório
+- Processado no servidor, só com dados da própria consultoria, protegido contra fórmulas de planilha e registrado
+
+## Apresentação comercial
+
+[apresentacao/personal-fit-apresentacao.pdf](apresentacao/personal-fit-apresentacao.pdf) — problema, solução, funcionalidades, comparação com o mercado, segurança e LGPD, planos e como começar.
+
+## Qualidade e monitoramento
+
+- Workflow **Auditoria**: 36 telas no celular (390px), Lighthouse, cabeçalhos, arquivos internos, tentativas de acesso indevido e exportações → [`auditoria/relatorio.md`](auditoria/relatorio.md)
+- Workflow **Monitor do site**: confere o site a cada 30 minutos e abre um alerta se cair
+- Checklist de projeto preenchido: [`docs/checklist-projeto.md`](docs/checklist-projeto.md)
+
+---
+
 ## Segurança
 
 - **Multi-tenant de verdade**: cada personal só enxerga os próprios dados, garantido no banco por Row Level Security, e não só na interface
