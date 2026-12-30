@@ -38,7 +38,7 @@
     }
   ],
   "base": "https://personal-fit-six.vercel.app",
-  "data": "2026-12-30T14:01:38.706Z",
+  "data": "2026-12-30T17:28:23.948Z",
   "celular": [
     {
       "nome": "pub-landing",
@@ -205,11 +205,43 @@
       ],
       "larguraExtra": 0,
       "h1": 1,
+      "pequenos": [
+        {
+          "t": "Personal Fit",
+          "w": 134,
+          "h": 34
+        }
+      ],
+      "nPequenos": 1,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Página não encontrada · Personal Fit"
+    },
+    {
+      "nome": "personal-painel-dados-importar",
+      "caminho": "/painel/dados/importar",
+      "status": 200,
+      "errosConsole": [],
+      "larguraExtra": 0,
+      "h1": 1,
       "pequenos": [],
       "nPequenos": 0,
       "fonteMenor16": [],
       "imgSemAlt": 0,
-      "titulo": "Personal Fit"
+      "titulo": "Importar dados"
+    },
+    {
+      "nome": "personal-painel-dados-importar?modulo=avaliacoes",
+      "caminho": "/painel/dados/importar?modulo=avaliacoes",
+      "status": 200,
+      "errosConsole": [],
+      "larguraExtra": 0,
+      "h1": 1,
+      "pequenos": [],
+      "nPequenos": 0,
+      "fonteMenor16": [],
+      "imgSemAlt": 0,
+      "titulo": "Importar dados"
     },
     {
       "nome": "personal-painel",
@@ -434,17 +466,15 @@
     {
       "nome": "personal-painel-dados",
       "caminho": "/painel/dados",
-      "status": 404,
-      "errosConsole": [
-        "Failed to load resource: the server responded with a status of 404 ()"
-      ],
+      "status": 200,
+      "errosConsole": [],
       "larguraExtra": 0,
       "h1": 1,
       "pequenos": [],
       "nPequenos": 0,
       "fonteMenor16": [],
       "imgSemAlt": 0,
-      "titulo": "Personal Fit"
+      "titulo": "Importar e exportar"
     },
     {
       "nome": "personal-painel-ajuda",
@@ -720,9 +750,9 @@
       "acessibilidade": 96,
       "boasPraticas": 100,
       "seo": 100,
-      "LCP_s": 1.68,
+      "LCP_s": 1.96,
       "CLS": 0,
-      "TBT_ms": 71,
+      "TBT_ms": 31,
       "falhas": [
         "link-in-text-block",
         "bf-cache"
@@ -734,9 +764,9 @@
       "acessibilidade": 96,
       "boasPraticas": 100,
       "seo": 100,
-      "LCP_s": 2.27,
-      "CLS": 0,
-      "TBT_ms": 23,
+      "LCP_s": 2.37,
+      "CLS": 0.002,
+      "TBT_ms": 45,
       "falhas": [
         "link-in-text-block",
         "bf-cache"
@@ -748,9 +778,9 @@
       "acessibilidade": 96,
       "boasPraticas": 100,
       "seo": 100,
-      "LCP_s": 2.37,
+      "LCP_s": 2.36,
       "CLS": 0.003,
-      "TBT_ms": 69,
+      "TBT_ms": 24,
       "falhas": [
         "link-in-text-block",
         "bf-cache"
@@ -841,5 +871,47 @@
       "inicio": ""
     }
   ],
-  "erros": []
+  "erros": [],
+  "exportacao": [
+    {
+      "modulo": "alunos",
+      "formato": "csv",
+      "status": 200,
+      "tipo": "text/csv; charset=utf-8",
+      "bytes": 1597,
+      "inicio": "efbbbf22"
+    },
+    {
+      "modulo": "alunos",
+      "formato": "xlsx",
+      "status": 200,
+      "tipo": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "bytes": 2405,
+      "inicio": "504b0304"
+    },
+    {
+      "modulo": "avaliacoes",
+      "formato": "pdf",
+      "status": 200,
+      "tipo": "application/pdf",
+      "bytes": 3794,
+      "inicio": "25504446"
+    },
+    {
+      "modulo": "fichas",
+      "formato": "json",
+      "status": 200,
+      "tipo": "application/json; charset=utf-8",
+      "bytes": 52872,
+      "inicio": "7b0a2020"
+    },
+    {
+      "modulo": "tudo",
+      "formato": "zip",
+      "status": 200,
+      "tipo": "application/zip",
+      "bytes": 50630,
+      "inicio": "504b0304"
+    }
+  ]
 }
