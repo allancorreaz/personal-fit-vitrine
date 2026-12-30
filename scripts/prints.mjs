@@ -39,6 +39,10 @@ try {
   // Visitante
   const v = await novaPagina(false);
   await print(v, "/", "landing");
+  const planos = v.locator("#planos");
+  if (await planos.count()) { await planos.screenshot({ path: `${SAIDA}/planos.jpg`, type: "jpeg", quality: 82 }); feitos.push("planos"); }
+  const vm = await novaPagina(true);
+  await print(vm, "/", "celular-landing");
 
   // Personal (computador)
   const p = await novaPagina(false);
@@ -69,6 +73,9 @@ try {
   await print(p, "/painel/assinatura", "assinatura");
   await print(p, "/painel/configuracoes", "ajustes");
   await print(p, "/painel/ajuda", "central-ajuda");
+  await print(p, "/painel/dados", "dados");
+  await print(p, "/painel/dados/importar", "importar");
+  await print(p, "/painel/equipe", "equipe");
 
   // Aluno (celular)
   const a = await novaPagina(true);

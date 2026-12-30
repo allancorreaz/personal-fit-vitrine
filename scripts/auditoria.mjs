@@ -61,8 +61,15 @@ try {
     const r = await p.goto(BASE + c, { waitUntil: "domcontentloaded" });
     rel.seguranca.push({ teste: `personal comum abre ${c}`, status: r?.status(), url: p.url().replace(BASE, ""), bloqueado: r?.status() === 404 || !p.url().includes("/admin") });
   }
-  const rotas = ["/painel", "/painel/alunos", "/painel/alunos/novo", "/painel/treinos", "/painel/treinos/exercicios", "/painel/financeiro", "/painel/financeiro/planos", "/painel/mensagens", "/painel/relatorios", "/painel/assinatura", "/painel/configuracoes", "/painel/equipe", "/painel/dados", "/painel/ajuda"];
+  const rotas = ["/painel/dados/importar", "/painel/dados/importar?modulo=avaliacoes", "/painel", "/painel/alunos", "/painel/alunos/novo", "/painel/treinos", "/painel/treinos/exercicios", "/painel/financeiro", "/painel/financeiro/planos", "/painel/mensagens", "/painel/relatorios", "/painel/assinatura", "/painel/configuracoes", "/painel/equipe", "/painel/dados", "/painel/ajuda"];
   for (const c of rotas) await medir(p, c, "personal" + c.replaceAll("/", "-"));
+  // Exportação (como o personal demo): cada formato precisa baixar
+  rel.exportacao = [];
+  for (const [mod, f] of [["alunos", "csv"], ["alunos", "xlsx"], ["avaliacoes", "pdf"], ["fichas", "json"], ["tudo", "zip"]]) {
+    const r = await p.request.get(`${BASE}/painel/dados/exportar?modulo=${mod}&formato=${f}`);
+    const corpo = await r.body();
+    rel.exportacao.push({ modulo: mod, formato: f, status: r.status(), tipo: r.headers()["content-type"], bytes: corpo.length, inicio: corpo.slice(0, 4).toString("hex") });
+  }
   await p.goto(BASE + "/painel/alunos", { waitUntil: "networkidle" });
   const hAluno = await p.locator('a[href^="/painel/alunos/"]').filter({ hasText: "Lucas" }).first().getAttribute("href").catch(() => null);
   if (hAluno) for (const s of ["", "/anamnese", "/chat"]) await medir(p, hAluno + s, "personal-aluno" + s.replace("/", "-"));
@@ -127,6 +134,7 @@ const md = [
   "## Celular (390px)", "| Tela | Status | Rolagem lateral (px) | h1 | Alvos < 40px | Inputs < 16px | Erros console |", "|---|---|---|---|---|---|---|",
   ...rel.celular.map((c) => `| ${c.caminho} | ${c.status} | ${c.larguraExtra} | ${c.h1} | ${c.nPequenos} | ${c.fonteMenor16.length} | ${c.errosConsole.length} |`), "",
   "## Segurança (acesso indevido deve ser bloqueado)", ...rel.seguranca.map((x) => `- ${x.teste}: ${x.status} → ${x.url} ${x.bloqueado ? "✅ bloqueado" : "❌ ACESSOU"}`), "",
+  "## Exportação (personal demo)", ...(rel.exportacao ?? []).map((x) => `- ${x.modulo}.${x.formato}: ${x.status} ${x.tipo} ${x.bytes} bytes`), "",
   "## Cabeçalhos", ...Object.entries(rel.cabecalhos).map(([k, v]) => `- ${k}: ${v}`), "",
   "## Arquivos internos (devem estar bloqueados)", ...rel.arquivos.map((a) => `- ${a.caminho}: ${a.status} ${a.ok ? "✅" : "❌"}`), "",
   "## Públicos", ...rel.publicas.map((a) => `- ${a.caminho}: ${a.status} ${a.tipo ?? ""}`), "",
