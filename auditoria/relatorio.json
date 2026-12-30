@@ -1,6 +1,44 @@
 {
+  "seguranca": [
+    {
+      "teste": "personal comum abre /admin",
+      "status": 404,
+      "url": "/admin",
+      "bloqueado": true
+    },
+    {
+      "teste": "personal comum abre /admin/planos",
+      "status": 404,
+      "url": "/admin/planos",
+      "bloqueado": true
+    },
+    {
+      "teste": "personal comum abre /admin/personais/00000000-0000-4000-8000-000000000000",
+      "status": 404,
+      "url": "/admin/personais/00000000-0000-4000-8000-000000000000",
+      "bloqueado": true
+    },
+    {
+      "teste": "aluno abre /painel",
+      "status": 200,
+      "url": "/app",
+      "bloqueado": true
+    },
+    {
+      "teste": "aluno abre /painel/financeiro",
+      "status": 200,
+      "url": "/app",
+      "bloqueado": true
+    },
+    {
+      "teste": "aluno abre /admin",
+      "status": 404,
+      "url": "/admin",
+      "bloqueado": true
+    }
+  ],
   "base": "https://personal-fit-six.vercel.app",
-  "data": "2026-12-28T15:38:04.730Z",
+  "data": "2026-12-30T14:01:38.706Z",
   "celular": [
     {
       "nome": "pub-landing",
@@ -9,19 +47,8 @@
       "errosConsole": [],
       "larguraExtra": 0,
       "h1": 1,
-      "pequenos": [
-        {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
-        },
-        {
-          "t": "Personal Fit",
-          "w": 103,
-          "h": 34
-        }
-      ],
-      "nPequenos": 2,
+      "pequenos": [],
+      "nPequenos": 0,
       "fonteMenor16": [],
       "imgSemAlt": 0,
       "titulo": "Personal Fit"
@@ -35,17 +62,12 @@
       "h1": 1,
       "pequenos": [
         {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
-        },
-        {
           "t": "Personal Fit",
           "w": 358,
           "h": 34
         }
       ],
-      "nPequenos": 2,
+      "nPequenos": 1,
       "fonteMenor16": [],
       "imgSemAlt": 0,
       "titulo": "Entrar · Personal Fit"
@@ -59,15 +81,20 @@
       "h1": 1,
       "pequenos": [
         {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
+          "t": "Termos de Uso",
+          "w": 95,
+          "h": 17
+        },
+        {
+          "t": "Política de Privacidade",
+          "w": 275,
+          "h": 37
         }
       ],
-      "nPequenos": 1,
+      "nPequenos": 2,
       "fonteMenor16": [],
       "imgSemAlt": 0,
-      "titulo": "Criar conta · Personal Fit"
+      "titulo": "Criar conta grátis · Personal Fit"
     },
     {
       "nome": "pub-recuperar",
@@ -76,14 +103,8 @@
       "errosConsole": [],
       "larguraExtra": 0,
       "h1": 1,
-      "pequenos": [
-        {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
-        }
-      ],
-      "nPequenos": 1,
+      "pequenos": [],
+      "nPequenos": 0,
       "fonteMenor16": [],
       "imgSemAlt": 0,
       "titulo": "Recuperar senha · Personal Fit"
@@ -91,65 +112,89 @@
     {
       "nome": "pub-privacidade",
       "caminho": "/privacidade",
-      "status": 404,
-      "errosConsole": [
-        "Failed to load resource: the server responded with a status of 404 ()"
-      ],
+      "status": 200,
+      "errosConsole": [],
       "larguraExtra": 0,
       "h1": 1,
       "pequenos": [
         {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
+          "t": "Termos de Uso",
+          "w": 91,
+          "h": 16
+        },
+        {
+          "t": "Política de Privacidade",
+          "w": 161,
+          "h": 16
+        },
+        {
+          "t": "Política de Cookies",
+          "w": 350,
+          "h": 36
         }
       ],
-      "nPequenos": 1,
+      "nPequenos": 3,
       "fonteMenor16": [],
       "imgSemAlt": 0,
-      "titulo": "Personal Fit"
+      "titulo": "Política de Privacidade · Personal Fit"
     },
     {
       "nome": "pub-termos",
       "caminho": "/termos",
-      "status": 404,
-      "errosConsole": [
-        "Failed to load resource: the server responded with a status of 404 ()"
-      ],
+      "status": 200,
+      "errosConsole": [],
       "larguraExtra": 0,
       "h1": 1,
       "pequenos": [
         {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
+          "t": "Termos de Uso",
+          "w": 91,
+          "h": 16
+        },
+        {
+          "t": "Política de Privacidade",
+          "w": 161,
+          "h": 16
+        },
+        {
+          "t": "Política de Cookies",
+          "w": 350,
+          "h": 36
         }
       ],
-      "nPequenos": 1,
+      "nPequenos": 3,
       "fonteMenor16": [],
       "imgSemAlt": 0,
-      "titulo": "Personal Fit"
+      "titulo": "Termos de Uso · Personal Fit"
     },
     {
       "nome": "pub-cookies",
       "caminho": "/cookies",
-      "status": 404,
-      "errosConsole": [
-        "Failed to load resource: the server responded with a status of 404 ()"
-      ],
+      "status": 200,
+      "errosConsole": [],
       "larguraExtra": 0,
       "h1": 1,
       "pequenos": [
         {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
+          "t": "Termos de Uso",
+          "w": 91,
+          "h": 16
+        },
+        {
+          "t": "Política de Privacidade",
+          "w": 161,
+          "h": 16
+        },
+        {
+          "t": "Política de Cookies",
+          "w": 350,
+          "h": 36
         }
       ],
-      "nPequenos": 1,
+      "nPequenos": 3,
       "fonteMenor16": [],
       "imgSemAlt": 0,
-      "titulo": "Personal Fit"
+      "titulo": "Política de Cookies · Personal Fit"
     },
     {
       "nome": "pub-404",
@@ -160,14 +205,8 @@
       ],
       "larguraExtra": 0,
       "h1": 1,
-      "pequenos": [
-        {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
-        }
-      ],
-      "nPequenos": 1,
+      "pequenos": [],
+      "nPequenos": 0,
       "fonteMenor16": [],
       "imgSemAlt": 0,
       "titulo": "Personal Fit"
@@ -181,14 +220,14 @@
       "h1": 1,
       "pequenos": [
         {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
+          "t": "?",
+          "w": 28,
+          "h": 28
         },
         {
-          "t": "Studio Demo Fit",
-          "w": 157,
-          "h": 34
+          "t": "A",
+          "w": 147,
+          "h": 37
         },
         {
           "t": "?",
@@ -198,7 +237,7 @@
         {
           "t": "A",
           "w": 147,
-          "h": 14
+          "h": 37
         },
         {
           "t": "?",
@@ -208,7 +247,7 @@
         {
           "t": "A",
           "w": 147,
-          "h": 14
+          "h": 37
         },
         {
           "t": "?",
@@ -218,39 +257,11 @@
         {
           "t": "A",
           "w": 147,
-          "h": 14
-        },
-        {
-          "t": "?",
-          "w": 28,
-          "h": 28
-        },
-        {
-          "t": "A",
-          "w": 147,
-          "h": 14
-        },
-        {
-          "t": "Ver financeiro →",
-          "w": 92,
-          "h": 19
+          "h": 37
         }
       ],
-      "nPequenos": 11,
-      "fonteMenor16": [
-        {
-          "n": "texto",
-          "f": 14
-        },
-        {
-          "n": "texto",
-          "f": 14
-        },
-        {
-          "n": "texto",
-          "f": 14
-        }
-      ],
+      "nPequenos": 8,
+      "fonteMenor16": [],
       "imgSemAlt": 0,
       "titulo": "Painel · Personal Fit"
     },
@@ -261,19 +272,8 @@
       "errosConsole": [],
       "larguraExtra": 0,
       "h1": 1,
-      "pequenos": [
-        {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
-        },
-        {
-          "t": "Studio Demo Fit",
-          "w": 157,
-          "h": 34
-        }
-      ],
-      "nPequenos": 2,
+      "pequenos": [],
+      "nPequenos": 0,
       "fonteMenor16": [],
       "imgSemAlt": 0,
       "titulo": "Alunos"
@@ -287,22 +287,12 @@
       "h1": 1,
       "pequenos": [
         {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
-        },
-        {
-          "t": "Studio Demo Fit",
-          "w": 157,
-          "h": 34
-        },
-        {
           "t": "← Alunos",
           "w": 358,
           "h": 20
         }
       ],
-      "nPequenos": 3,
+      "nPequenos": 1,
       "fonteMenor16": [],
       "imgSemAlt": 0,
       "titulo": "Painel · Personal Fit"
@@ -314,19 +304,8 @@
       "errosConsole": [],
       "larguraExtra": 0,
       "h1": 1,
-      "pequenos": [
-        {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
-        },
-        {
-          "t": "Studio Demo Fit",
-          "w": 157,
-          "h": 34
-        }
-      ],
-      "nPequenos": 2,
+      "pequenos": [],
+      "nPequenos": 0,
       "fonteMenor16": [],
       "imgSemAlt": 0,
       "titulo": "Treinos"
@@ -338,24 +317,8 @@
       "errosConsole": [],
       "larguraExtra": 0,
       "h1": 1,
-      "pequenos": [
-        {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
-        },
-        {
-          "t": "Studio Demo Fit",
-          "w": 157,
-          "h": 34
-        },
-        {
-          "t": "← Treinos",
-          "w": 285,
-          "h": 20
-        }
-      ],
-      "nPequenos": 3,
+      "pequenos": [],
+      "nPequenos": 0,
       "fonteMenor16": [],
       "imgSemAlt": 0,
       "titulo": "Exercícios"
@@ -367,19 +330,8 @@
       "errosConsole": [],
       "larguraExtra": 0,
       "h1": 1,
-      "pequenos": [
-        {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
-        },
-        {
-          "t": "Studio Demo Fit",
-          "w": 157,
-          "h": 34
-        }
-      ],
-      "nPequenos": 2,
+      "pequenos": [],
+      "nPequenos": 0,
       "fonteMenor16": [],
       "imgSemAlt": 0,
       "titulo": "Financeiro"
@@ -393,37 +345,12 @@
       "h1": 1,
       "pequenos": [
         {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
-        },
-        {
-          "t": "Studio Demo Fit",
-          "w": 157,
-          "h": 34
-        },
-        {
           "t": "← Financeiro",
           "w": 358,
           "h": 20
-        },
-        {
-          "t": "Consultoria mensal\nR$ 150,00 · Mensal",
-          "w": 320,
-          "h": 21
-        },
-        {
-          "t": "Consultoria semestral\nR$ 720,00 · Semest",
-          "w": 320,
-          "h": 21
-        },
-        {
-          "t": "Consultoria trimestral\nR$ 399,00 · Trime",
-          "w": 320,
-          "h": 21
         }
       ],
-      "nPequenos": 6,
+      "nPequenos": 1,
       "fonteMenor16": [],
       "imgSemAlt": 0,
       "titulo": "Painel · Personal Fit"
@@ -435,19 +362,8 @@
       "errosConsole": [],
       "larguraExtra": 0,
       "h1": 1,
-      "pequenos": [
-        {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
-        },
-        {
-          "t": "Studio Demo Fit",
-          "w": 157,
-          "h": 34
-        }
-      ],
-      "nPequenos": 2,
+      "pequenos": [],
+      "nPequenos": 0,
       "fonteMenor16": [],
       "imgSemAlt": 0,
       "titulo": "Mensagens"
@@ -459,19 +375,8 @@
       "errosConsole": [],
       "larguraExtra": 0,
       "h1": 1,
-      "pequenos": [
-        {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
-        },
-        {
-          "t": "Studio Demo Fit",
-          "w": 157,
-          "h": 34
-        }
-      ],
-      "nPequenos": 2,
+      "pequenos": [],
+      "nPequenos": 0,
       "fonteMenor16": [],
       "imgSemAlt": 0,
       "titulo": "Relatórios"
@@ -483,19 +388,8 @@
       "errosConsole": [],
       "larguraExtra": 0,
       "h1": 1,
-      "pequenos": [
-        {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
-        },
-        {
-          "t": "Studio Demo Fit",
-          "w": 157,
-          "h": 34
-        }
-      ],
-      "nPequenos": 2,
+      "pequenos": [],
+      "nPequenos": 0,
       "fonteMenor16": [],
       "imgSemAlt": 0,
       "titulo": "Assinatura"
@@ -509,16 +403,6 @@
       "h1": 1,
       "pequenos": [
         {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
-        },
-        {
-          "t": "Studio Demo Fit",
-          "w": 157,
-          "h": 34
-        },
-        {
           "t": "?",
           "w": 28,
           "h": 28
@@ -526,15 +410,10 @@
         {
           "t": "A",
           "w": 147,
-          "h": 14
-        },
-        {
-          "t": "Trocar senha",
-          "w": 320,
-          "h": 20
+          "h": 37
         }
       ],
-      "nPequenos": 5,
+      "nPequenos": 2,
       "fonteMenor16": [],
       "imgSemAlt": 0,
       "titulo": "Configurações"
@@ -542,23 +421,15 @@
     {
       "nome": "personal-painel-equipe",
       "caminho": "/painel/equipe",
-      "status": 404,
-      "errosConsole": [
-        "Failed to load resource: the server responded with a status of 404 ()"
-      ],
+      "status": 200,
+      "errosConsole": [],
       "larguraExtra": 0,
       "h1": 1,
-      "pequenos": [
-        {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
-        }
-      ],
-      "nPequenos": 1,
+      "pequenos": [],
+      "nPequenos": 0,
       "fonteMenor16": [],
       "imgSemAlt": 0,
-      "titulo": "Personal Fit"
+      "titulo": "Equipe"
     },
     {
       "nome": "personal-painel-dados",
@@ -569,14 +440,8 @@
       ],
       "larguraExtra": 0,
       "h1": 1,
-      "pequenos": [
-        {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
-        }
-      ],
-      "nPequenos": 1,
+      "pequenos": [],
+      "nPequenos": 0,
       "fonteMenor16": [],
       "imgSemAlt": 0,
       "titulo": "Personal Fit"
@@ -590,39 +455,34 @@
       "h1": 1,
       "pequenos": [
         {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
+          "t": "Termos de Uso",
+          "w": 96,
+          "h": 21
         },
         {
-          "t": "Studio Demo Fit",
-          "w": 157,
-          "h": 34
+          "t": "Política de Privacidade",
+          "w": 149,
+          "h": 21
+        },
+        {
+          "t": "Política de Cookies",
+          "w": 123,
+          "h": 21
         }
       ],
-      "nPequenos": 2,
+      "nPequenos": 3,
       "fonteMenor16": [],
       "imgSemAlt": 0,
       "titulo": "Central de ajuda"
     },
     {
       "nome": "personal-aluno",
-      "caminho": "/painel/alunos/2baa60b9-7966-4822-9b5c-9f69edaa1f69",
+      "caminho": "/painel/alunos/f4062cdf-4985-4c0e-9df3-abcfc099e2e5",
       "status": 200,
       "errosConsole": [],
       "larguraExtra": 0,
       "h1": 1,
       "pequenos": [
-        {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
-        },
-        {
-          "t": "Studio Demo Fit",
-          "w": 157,
-          "h": 34
-        },
         {
           "t": "← Alunos",
           "w": 358,
@@ -636,7 +496,7 @@
         {
           "t": "A",
           "w": 147,
-          "h": 14
+          "h": 37
         },
         {
           "t": "?",
@@ -646,7 +506,7 @@
         {
           "t": "A",
           "w": 147,
-          "h": 14
+          "h": 37
         },
         {
           "t": "?",
@@ -656,137 +516,61 @@
         {
           "t": "A",
           "w": 147,
-          "h": 14
-        },
-        {
-          "t": "Editar dados",
-          "w": 320,
-          "h": 20
+          "h": 37
         }
       ],
-      "nPequenos": 10,
+      "nPequenos": 7,
       "fonteMenor16": [],
       "imgSemAlt": 0,
       "titulo": "Painel · Personal Fit"
     },
     {
       "nome": "personal-aluno-anamnese",
-      "caminho": "/painel/alunos/2baa60b9-7966-4822-9b5c-9f69edaa1f69/anamnese",
+      "caminho": "/painel/alunos/f4062cdf-4985-4c0e-9df3-abcfc099e2e5/anamnese",
       "status": 200,
       "errosConsole": [],
       "larguraExtra": 0,
       "h1": 1,
-      "pequenos": [
-        {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
-        },
-        {
-          "t": "Studio Demo Fit",
-          "w": 157,
-          "h": 34
-        },
-        {
-          "t": "← Lucas Demonstração",
-          "w": 358,
-          "h": 20
-        }
-      ],
-      "nPequenos": 3,
+      "pequenos": [],
+      "nPequenos": 0,
       "fonteMenor16": [],
       "imgSemAlt": 0,
       "titulo": "Anamnese"
     },
     {
       "nome": "personal-aluno-chat",
-      "caminho": "/painel/alunos/2baa60b9-7966-4822-9b5c-9f69edaa1f69/chat",
+      "caminho": "/painel/alunos/f4062cdf-4985-4c0e-9df3-abcfc099e2e5/chat",
       "status": 200,
       "errosConsole": [],
       "larguraExtra": 0,
       "h1": 1,
       "pequenos": [
-        {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
-        },
-        {
-          "t": "Studio Demo Fit",
-          "w": 157,
-          "h": 34
-        },
         {
           "t": "← Lucas Demonstração",
           "w": 358,
           "h": 20
         }
       ],
-      "nPequenos": 3,
+      "nPequenos": 1,
       "fonteMenor16": [],
       "imgSemAlt": 0,
       "titulo": "Painel · Personal Fit"
     },
     {
       "nome": "personal-ficha",
-      "caminho": "/painel/treinos/1d8d4b57-4cf0-426f-84e2-1de23a2ca6b7",
+      "caminho": "/painel/treinos/573b7911-2c31-4f61-9b80-474e951e93c2",
       "status": 200,
       "errosConsole": [],
       "larguraExtra": 0,
       "h1": 1,
       "pequenos": [
         {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
-        },
-        {
-          "t": "Studio Demo Fit",
-          "w": 157,
-          "h": 34
-        },
-        {
           "t": "← Treinos",
           "w": 358,
           "h": 20
-        },
-        {
-          "t": "Full body\n5 exercícios · editar nome",
-          "w": 320,
-          "h": 20
-        },
-        {
-          "t": "3 × 12 · descanso 60s — editar",
-          "w": 320,
-          "h": 19
-        },
-        {
-          "t": "3 × 12 · descanso 60s — editar",
-          "w": 320,
-          "h": 19
-        },
-        {
-          "t": "3 × 12 · descanso 60s — editar",
-          "w": 320,
-          "h": 19
-        },
-        {
-          "t": "3 × 12 · descanso 60s — editar",
-          "w": 320,
-          "h": 19
-        },
-        {
-          "t": "3 × 12 · descanso 60s — editar",
-          "w": 320,
-          "h": 19
-        },
-        {
-          "t": "Dados da ficha",
-          "w": 320,
-          "h": 20
         }
       ],
-      "nPequenos": 10,
+      "nPequenos": 1,
       "fonteMenor16": [],
       "imgSemAlt": 0,
       "titulo": "Painel · Personal Fit"
@@ -800,16 +584,6 @@
       "h1": 1,
       "pequenos": [
         {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
-        },
-        {
-          "t": "Studio Demo Fit",
-          "w": 157,
-          "h": 34
-        },
-        {
           "t": "?",
           "w": 28,
           "h": 28
@@ -817,10 +591,10 @@
         {
           "t": "A",
           "w": 147,
-          "h": 14
+          "h": 37
         }
       ],
-      "nPequenos": 4,
+      "nPequenos": 2,
       "fonteMenor16": [],
       "imgSemAlt": 0,
       "titulo": "Meu treino · Personal Fit"
@@ -832,19 +606,8 @@
       "errosConsole": [],
       "larguraExtra": 0,
       "h1": 1,
-      "pequenos": [
-        {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
-        },
-        {
-          "t": "Studio Demo Fit",
-          "w": 157,
-          "h": 34
-        }
-      ],
-      "nPequenos": 2,
+      "pequenos": [],
+      "nPequenos": 0,
       "fonteMenor16": [],
       "imgSemAlt": 0,
       "titulo": "Histórico"
@@ -856,19 +619,8 @@
       "errosConsole": [],
       "larguraExtra": 0,
       "h1": 1,
-      "pequenos": [
-        {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
-        },
-        {
-          "t": "Studio Demo Fit",
-          "w": 157,
-          "h": 34
-        }
-      ],
-      "nPequenos": 2,
+      "pequenos": [],
+      "nPequenos": 0,
       "fonteMenor16": [],
       "imgSemAlt": 0,
       "titulo": "Evolução"
@@ -880,19 +632,8 @@
       "errosConsole": [],
       "larguraExtra": 0,
       "h1": 1,
-      "pequenos": [
-        {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
-        },
-        {
-          "t": "Studio Demo Fit",
-          "w": 157,
-          "h": 34
-        }
-      ],
-      "nPequenos": 2,
+      "pequenos": [],
+      "nPequenos": 0,
       "fonteMenor16": [],
       "imgSemAlt": 0,
       "titulo": "Conversa"
@@ -904,19 +645,8 @@
       "errosConsole": [],
       "larguraExtra": 0,
       "h1": 1,
-      "pequenos": [
-        {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
-        },
-        {
-          "t": "Studio Demo Fit",
-          "w": 157,
-          "h": 34
-        }
-      ],
-      "nPequenos": 2,
+      "pequenos": [],
+      "nPequenos": 0,
       "fonteMenor16": [],
       "imgSemAlt": 0,
       "titulo": "Pagamentos"
@@ -928,24 +658,8 @@
       "errosConsole": [],
       "larguraExtra": 0,
       "h1": 1,
-      "pequenos": [
-        {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
-        },
-        {
-          "t": "Studio Demo Fit",
-          "w": 157,
-          "h": 34
-        },
-        {
-          "t": "Trocar senha",
-          "w": 320,
-          "h": 20
-        }
-      ],
-      "nPequenos": 3,
+      "pequenos": [],
+      "nPequenos": 0,
       "fonteMenor16": [],
       "imgSemAlt": 0,
       "titulo": "Perfil"
@@ -959,71 +673,41 @@
       "h1": 1,
       "pequenos": [
         {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
+          "t": "Termos de Uso",
+          "w": 96,
+          "h": 21
         },
         {
-          "t": "Studio Demo Fit",
-          "w": 157,
-          "h": 34
+          "t": "Política de Privacidade",
+          "w": 149,
+          "h": 21
+        },
+        {
+          "t": "Política de Cookies",
+          "w": 123,
+          "h": 21
         }
       ],
-      "nPequenos": 2,
+      "nPequenos": 3,
       "fonteMenor16": [],
       "imgSemAlt": 0,
       "titulo": "Central de ajuda"
     },
     {
       "nome": "aluno-treino",
-      "caminho": "/app/treino/917e6641-05ec-475f-b7fd-80f531e69e05",
+      "caminho": "/app/treino/6de447bc-8ab0-4d44-ab47-4de30d743044",
       "status": 200,
       "errosConsole": [],
       "larguraExtra": 0,
       "h1": 1,
       "pequenos": [
         {
-          "t": "Pular para o conteúdo",
-          "w": 175,
-          "h": 38
-        },
-        {
-          "t": "Studio Demo Fit",
-          "w": 157,
-          "h": 34
-        },
-        {
           "t": "← Treinos",
           "w": 358,
           "h": 20
-        },
-        {
-          "t": "Ver execução",
-          "w": 320,
-          "h": 19
-        },
-        {
-          "t": "Ver execução",
-          "w": 320,
-          "h": 19
-        },
-        {
-          "t": "Ver execução",
-          "w": 320,
-          "h": 19
-        },
-        {
-          "t": "Ver execução",
-          "w": 320,
-          "h": 19
-        },
-        {
-          "t": "Ver execução",
-          "w": 320,
-          "h": 19
         }
       ],
-      "nPequenos": 8,
+      "nPequenos": 1,
       "fonteMenor16": [],
       "imgSemAlt": 0,
       "titulo": "Meu treino · Personal Fit"
@@ -1032,41 +716,43 @@
   "lighthouse": [
     {
       "pagina": "/",
-      "performance": 100,
-      "acessibilidade": 100,
+      "performance": 99,
+      "acessibilidade": 96,
       "boasPraticas": 100,
       "seo": 100,
-      "LCP_s": 1.77,
+      "LCP_s": 1.68,
       "CLS": 0,
-      "TBT_ms": 26,
+      "TBT_ms": 71,
       "falhas": [
+        "link-in-text-block",
         "bf-cache"
       ]
     },
     {
       "pagina": "/entrar",
-      "performance": 99,
-      "acessibilidade": 100,
+      "performance": 98,
+      "acessibilidade": 96,
       "boasPraticas": 100,
       "seo": 100,
-      "LCP_s": 2.16,
-      "CLS": 0.002,
-      "TBT_ms": 20,
+      "LCP_s": 2.27,
+      "CLS": 0,
+      "TBT_ms": 23,
       "falhas": [
+        "link-in-text-block",
         "bf-cache"
       ]
     },
     {
       "pagina": "/cadastro",
-      "performance": 100,
-      "acessibilidade": 100,
-      "boasPraticas": 96,
+      "performance": 98,
+      "acessibilidade": 96,
+      "boasPraticas": 100,
       "seo": 100,
-      "LCP_s": 1.36,
-      "CLS": 0.002,
-      "TBT_ms": 24,
+      "LCP_s": 2.37,
+      "CLS": 0.003,
+      "TBT_ms": 69,
       "falhas": [
-        "font-size",
+        "link-in-text-block",
         "bf-cache"
       ]
     }
@@ -1120,15 +806,15 @@
   "publicas": [
     {
       "caminho": "/robots.txt",
-      "status": 404,
-      "tipo": "text/html; charset=utf-8",
-      "inicio": ""
+      "status": 200,
+      "tipo": "text/plain; charset=utf-8",
+      "inicio": "User-Agent: *\nAllow: /\nAllow: /privacidade\nAllow: /termos\nAllow: /cookies\nAllow: /cadastro\nAllow: /entrar\nDisallow: /painel\nDisallow: /app\nDisallow: /admin\nDisallow: /api\nDisallow: /convite\nDisallow: /equipe\nDisallow: /pagar\nDisallow: /demo\nDisallow: /inicio\n\nSitemap: https://personal-fit-six.vercel.app/sitemap.xml\n"
     },
     {
       "caminho": "/sitemap.xml",
-      "status": 404,
-      "tipo": "text/html; charset=utf-8",
-      "inicio": ""
+      "status": 200,
+      "tipo": "application/xml",
+      "inicio": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n<url>\n<loc>https://personal-fit-six.vercel.app/</loc>\n<changefreq>weekly</changefreq>\n<priority>1</priority>\n</url>\n<url>\n<loc>https://personal-fit-six.vercel.app/cadastro</loc>\n<changefreq>monthly</changefreq>\n<priority>0.8</priority>\n</url>\n<url>\n<loc>https://personal-fit-six.vercel.app/entrar</lo"
     },
     {
       "caminho": "/manifest.webmanifest",
@@ -1144,8 +830,8 @@
     },
     {
       "caminho": "/icon.png",
-      "status": 404,
-      "tipo": "text/html; charset=utf-8",
+      "status": 200,
+      "tipo": "image/png",
       "inicio": ""
     },
     {
