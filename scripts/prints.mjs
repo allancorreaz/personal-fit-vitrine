@@ -30,6 +30,7 @@ async function entrar(page, perfil) {
 
 async function print(page, caminho, nome) {
   await page.goto(BASE + caminho, { waitUntil: "networkidle" });
+  await page.getByRole("button", { name: "Recusar" }).first().click({ timeout: 1500 }).catch(() => {});
   await page.waitForTimeout(600);
   await page.screenshot({ path: `${SAIDA}/${nome}.jpg`, type: "jpeg", quality: 82 });
   feitos.push(nome);
