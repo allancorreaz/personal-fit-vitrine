@@ -109,10 +109,17 @@ Web e PWA hoje, com o app para celular (Capacitor) preparado.
 - **Dupla verificação nos pagamentos**: o aviso do gateway precisa trazer um token secreto (comparado em tempo constante), e mesmo assim o pagamento é consultado de novo na API antes da baixa
 - **Dados de cartão nunca passam pelo sistema**: o aluno digita o cartão na página segura do Asaas
 - Rotina diária de conferência para recuperar qualquer aviso perdido
-- Cabeçalhos de segurança: Content-Security-Policy, HSTS, X-Frame-Options, nosniff
-- Teste de invasão nas regras do banco (17 de 18 ataques bloqueados de primeira; o restante foi corrigido) e 0 vulnerabilidades no npm audit
+- Cabeçalhos de segurança: Content-Security-Policy, HSTS, X-Frame-Options, nosniff, COOP e Permissions-Policy
+- Limite de tentativas em login, cadastro, convites, conta de demonstração e página pública de pagamento; links de convite/pagamento só são gerados para endereços confiáveis
+- Teste de invasão nas regras do banco (17 de 18 ataques bloqueados de primeira; o restante foi corrigido) e revisão de segurança do código em 30/12/2026 (proxy cobrindo /admin, hash de IP com HMAC, host do YouTube exato)
 
 ---
+
+## Pendências antes do lançamento
+
+- Dados legais (CNPJ, razão social e e-mail do encarregado de dados) e revisão jurídica dos textos de privacidade, termos e cookies
+- E-mail transacional (Resend + SMTP do Supabase Auth) e Asaas em produção, com homologação de pagamento de ponta a ponta
+- Migrações de equipe (permissões por papel no banco) e da régua de cobrança, aguardando aplicação no Supabase
 
 ## Tecnologias
 
