@@ -5,7 +5,11 @@ Web e PWA hoje, com o app para celular (Capacitor) preparado.
 
 🔗 **Demonstração:** https://personal-fit-six.vercel.app
 
+> **Status: em desenvolvimento/homologação**, com demonstração pública.
+>
 > Este repositório é uma vitrine. O código-fonte é privado.
+>
+> **Privacidade e termos:** [política de privacidade](https://personal-fit-six.vercel.app/privacidade) · [termos de uso](https://personal-fit-six.vercel.app/termos) · [cookies](https://personal-fit-six.vercel.app/cookies)
 
 ---
 
