@@ -10,6 +10,8 @@ Web e PWA hoje, com o app para celular (Capacitor) preparado.
 > Este repositório é uma vitrine. O código-fonte é privado.
 >
 > **Privacidade e termos:** [política de privacidade](https://personal-fit-six.vercel.app/privacidade) · [termos de uso](https://personal-fit-six.vercel.app/termos) · [cookies](https://personal-fit-six.vercel.app/cookies)
+>
+> Banner de cookies com **Aceitar / Recusar / Personalizar** de mesmo destaque (medição só após aceite), aceite de Termos/Privacidade registrado no banco com versão e data/hora, e re-aceite quando os documentos mudam. Os textos legais estão marcados como modelo para revisão jurídica.
 
 ---
 
