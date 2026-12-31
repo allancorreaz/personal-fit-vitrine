@@ -38,7 +38,7 @@
     }
   ],
   "base": "https://personal-fit-six.vercel.app",
-  "data": "2026-12-31T12:36:20.301Z",
+  "data": "2026-12-31T13:43:36.253Z",
   "celular": [
     {
       "nome": "pub-landing",
@@ -51,7 +51,7 @@
       "nPequenos": 0,
       "fonteMenor16": [],
       "imgSemAlt": 0,
-      "titulo": "Personal Fit"
+      "titulo": "Personal Fit — app para personal trainer: treinos, alunos e cobranças"
     },
     {
       "nome": "pub-entrar",
@@ -89,9 +89,14 @@
           "t": "Política de Privacidade",
           "w": 275,
           "h": 37
+        },
+        {
+          "t": "política de cancelamento e reembolso",
+          "w": 216,
+          "h": 37
         }
       ],
-      "nPequenos": 2,
+      "nPequenos": 3,
       "fonteMenor16": [],
       "imgSemAlt": 0,
       "titulo": "Criar conta grátis · Personal Fit"
@@ -131,9 +136,14 @@
           "t": "Política de Cookies",
           "w": 350,
           "h": 36
+        },
+        {
+          "t": "Cancelamento e reembolso",
+          "w": 168,
+          "h": 16
         }
       ],
-      "nPequenos": 3,
+      "nPequenos": 4,
       "fonteMenor16": [],
       "imgSemAlt": 0,
       "titulo": "Política de Privacidade · Personal Fit"
@@ -160,9 +170,14 @@
           "t": "Política de Cookies",
           "w": 350,
           "h": 36
+        },
+        {
+          "t": "Cancelamento e reembolso",
+          "w": 168,
+          "h": 16
         }
       ],
-      "nPequenos": 3,
+      "nPequenos": 4,
       "fonteMenor16": [],
       "imgSemAlt": 0,
       "titulo": "Termos de Uso · Personal Fit"
@@ -189,9 +204,14 @@
           "t": "Política de Cookies",
           "w": 350,
           "h": 36
+        },
+        {
+          "t": "Cancelamento e reembolso",
+          "w": 168,
+          "h": 16
         }
       ],
-      "nPequenos": 3,
+      "nPequenos": 4,
       "fonteMenor16": [],
       "imgSemAlt": 0,
       "titulo": "Política de Cookies · Personal Fit"
@@ -746,13 +766,13 @@
   "lighthouse": [
     {
       "pagina": "/",
-      "performance": 97,
+      "performance": 100,
       "acessibilidade": 100,
       "boasPraticas": 100,
       "seo": 100,
-      "LCP_s": 2.41,
+      "LCP_s": 1.53,
       "CLS": 0,
-      "TBT_ms": 47,
+      "TBT_ms": 22,
       "falhas": [
         "bf-cache"
       ]
@@ -762,11 +782,26 @@
       "performance": 98,
       "acessibilidade": 100,
       "boasPraticas": 100,
-      "seo": 100,
-      "LCP_s": 2.26,
-      "CLS": 0,
-      "TBT_ms": 31,
+      "seo": 92,
+      "LCP_s": 2.27,
+      "CLS": 0.002,
+      "TBT_ms": 38,
       "falhas": [
+        "canonical",
+        "bf-cache"
+      ]
+    },
+    {
+      "pagina": "/cadastro",
+      "performance": 99,
+      "acessibilidade": 100,
+      "boasPraticas": 100,
+      "seo": 92,
+      "LCP_s": 2.26,
+      "CLS": 0.004,
+      "TBT_ms": 29,
+      "falhas": [
+        "canonical",
         "bf-cache"
       ]
     }
@@ -822,7 +857,7 @@
       "caminho": "/robots.txt",
       "status": 200,
       "tipo": "text/plain; charset=utf-8",
-      "inicio": "User-Agent: *\nAllow: /\nAllow: /privacidade\nAllow: /termos\nAllow: /cookies\nAllow: /cadastro\nAllow: /entrar\nDisallow: /painel\nDisallow: /app\nDisallow: /admin\nDisallow: /api\nDisallow: /convite\nDisallow: /equipe\nDisallow: /pagar\nDisallow: /demo\nDisallow: /inicio\n\nSitemap: https://personal-fit-six.vercel.app/sitemap.xml\n"
+      "inicio": "User-Agent: Googlebot\nAllow: /\nAllow: /llms.txt\nAllow: /llms-full.txt\nDisallow: /painel\nDisallow: /app$\nDisallow: /app/\nDisallow: /admin\nDisallow: /api\nDisallow: /convite\nDisallow: /equipe\nDisallow: /pagar\nDisallow: /demo\nDisallow: /inicio\nDisallow: /auth\nDisallow: /redefinir-senha\nDisallow: /assistente-publico\n\nUser-Agent: Bingbot\nAllow: /\nAllow: /llms.txt\nAllow: /llms-full.txt\nDisallow: /painel\n"
     },
     {
       "caminho": "/sitemap.xml",
@@ -855,17 +890,15 @@
       "inicio": ""
     }
   ],
-  "erros": [
-    "lighthouse /cadastro: Error: Command failed: npx --yes lighthouse@12 https://personal-fit-six.vercel.app/cadastro --quiet --output=json --output-path=auditoria/lh-cadastro.json --chrome-flags=--headless=new --no-sandbox --only-categories=performance,accessibility,best-practices,seo"
-  ],
+  "erros": [],
   "exportacao": [
     {
       "modulo": "alunos",
       "formato": "csv",
       "status": 200,
-      "tipo": "text/html; charset=utf-8",
-      "bytes": 19954,
-      "inicio": "3c21444f"
+      "tipo": "text/csv; charset=utf-8",
+      "bytes": 1597,
+      "inicio": "efbbbf22"
     },
     {
       "modulo": "alunos",
@@ -880,7 +913,7 @@
       "formato": "pdf",
       "status": 200,
       "tipo": "application/pdf",
-      "bytes": 3763,
+      "bytes": 3764,
       "inicio": "25504446"
     },
     {
@@ -896,7 +929,7 @@
       "formato": "zip",
       "status": 200,
       "tipo": "application/zip",
-      "bytes": 50925,
+      "bytes": 50932,
       "inicio": "504b0304"
     }
   ]
