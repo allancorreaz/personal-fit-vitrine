@@ -77,6 +77,13 @@ try {
   await print(p, "/painel/dados", "dados");
   await print(p, "/painel/dados/importar", "importar");
   await print(p, "/painel/equipe", "equipe");
+  await print(p, "/painel/assistente", "assistente");
+  // pergunta de exemplo no chat do assistente
+  await p.getByLabel("Sua pergunta").fill("Quem está atrasado?").catch(() => {});
+  await p.getByRole("button", { name: "Perguntar" }).click().catch(() => {});
+  await p.getByText("Você: Quem está atrasado?").waitFor({ timeout: 15000 }).catch(() => {});
+  await p.screenshot({ path: `${SAIDA}/assistente-pergunta.jpg`, type: "jpeg", quality: 82, fullPage: true });
+  feitos.push("assistente-pergunta");
 
   // Aluno (celular)
   const a = await novaPagina(true);
@@ -94,6 +101,7 @@ try {
   const m = await novaPagina(true);
   await entrar(m, "personal");
   await print(m, "/painel", "celular-painel");
+  await print(m, "/painel/assistente", "celular-assistente");
 } finally {
   await browser.close();
 }
