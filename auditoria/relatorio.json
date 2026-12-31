@@ -38,7 +38,7 @@
     }
   ],
   "base": "https://personal-fit-six.vercel.app",
-  "data": "2026-12-30T17:28:23.948Z",
+  "data": "2026-12-31T12:36:20.301Z",
   "celular": [
     {
       "nome": "pub-landing",
@@ -507,7 +507,7 @@
     },
     {
       "nome": "personal-aluno",
-      "caminho": "/painel/alunos/f4062cdf-4985-4c0e-9df3-abcfc099e2e5",
+      "caminho": "/painel/alunos/88edb5d7-254d-428d-8947-71a387860754",
       "status": 200,
       "errosConsole": [],
       "larguraExtra": 0,
@@ -556,7 +556,7 @@
     },
     {
       "nome": "personal-aluno-anamnese",
-      "caminho": "/painel/alunos/f4062cdf-4985-4c0e-9df3-abcfc099e2e5/anamnese",
+      "caminho": "/painel/alunos/88edb5d7-254d-428d-8947-71a387860754/anamnese",
       "status": 200,
       "errosConsole": [],
       "larguraExtra": 0,
@@ -569,7 +569,7 @@
     },
     {
       "nome": "personal-aluno-chat",
-      "caminho": "/painel/alunos/f4062cdf-4985-4c0e-9df3-abcfc099e2e5/chat",
+      "caminho": "/painel/alunos/88edb5d7-254d-428d-8947-71a387860754/chat",
       "status": 200,
       "errosConsole": [],
       "larguraExtra": 0,
@@ -588,7 +588,7 @@
     },
     {
       "nome": "personal-ficha",
-      "caminho": "/painel/treinos/573b7911-2c31-4f61-9b80-474e951e93c2",
+      "caminho": "/painel/treinos/a3c0053a-d876-4adf-a251-dfc174a6789e",
       "status": 200,
       "errosConsole": [],
       "larguraExtra": 0,
@@ -725,7 +725,7 @@
     },
     {
       "nome": "aluno-treino",
-      "caminho": "/app/treino/6de447bc-8ab0-4d44-ab47-4de30d743044",
+      "caminho": "/app/treino/34f25de6-0d33-4b1f-8b1e-9b6357222132",
       "status": 200,
       "errosConsole": [],
       "larguraExtra": 0,
@@ -746,43 +746,27 @@
   "lighthouse": [
     {
       "pagina": "/",
-      "performance": 99,
-      "acessibilidade": 96,
+      "performance": 97,
+      "acessibilidade": 100,
       "boasPraticas": 100,
       "seo": 100,
-      "LCP_s": 1.96,
+      "LCP_s": 2.41,
       "CLS": 0,
-      "TBT_ms": 31,
+      "TBT_ms": 47,
       "falhas": [
-        "link-in-text-block",
         "bf-cache"
       ]
     },
     {
       "pagina": "/entrar",
       "performance": 98,
-      "acessibilidade": 96,
+      "acessibilidade": 100,
       "boasPraticas": 100,
       "seo": 100,
-      "LCP_s": 2.37,
-      "CLS": 0.002,
-      "TBT_ms": 45,
+      "LCP_s": 2.26,
+      "CLS": 0,
+      "TBT_ms": 31,
       "falhas": [
-        "link-in-text-block",
-        "bf-cache"
-      ]
-    },
-    {
-      "pagina": "/cadastro",
-      "performance": 98,
-      "acessibilidade": 96,
-      "boasPraticas": 100,
-      "seo": 100,
-      "LCP_s": 2.36,
-      "CLS": 0.003,
-      "TBT_ms": 24,
-      "falhas": [
-        "link-in-text-block",
         "bf-cache"
       ]
     }
@@ -854,8 +838,8 @@
     },
     {
       "caminho": "/opengraph-image",
-      "status": 404,
-      "tipo": "text/html; charset=utf-8",
+      "status": 200,
+      "tipo": "image/png",
       "inicio": ""
     },
     {
@@ -871,22 +855,24 @@
       "inicio": ""
     }
   ],
-  "erros": [],
+  "erros": [
+    "lighthouse /cadastro: Error: Command failed: npx --yes lighthouse@12 https://personal-fit-six.vercel.app/cadastro --quiet --output=json --output-path=auditoria/lh-cadastro.json --chrome-flags=--headless=new --no-sandbox --only-categories=performance,accessibility,best-practices,seo"
+  ],
   "exportacao": [
     {
       "modulo": "alunos",
       "formato": "csv",
       "status": 200,
-      "tipo": "text/csv; charset=utf-8",
-      "bytes": 1597,
-      "inicio": "efbbbf22"
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 19954,
+      "inicio": "3c21444f"
     },
     {
       "modulo": "alunos",
       "formato": "xlsx",
       "status": 200,
       "tipo": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-      "bytes": 2405,
+      "bytes": 2404,
       "inicio": "504b0304"
     },
     {
@@ -894,7 +880,7 @@
       "formato": "pdf",
       "status": 200,
       "tipo": "application/pdf",
-      "bytes": 3794,
+      "bytes": 3763,
       "inicio": "25504446"
     },
     {
@@ -910,7 +896,7 @@
       "formato": "zip",
       "status": 200,
       "tipo": "application/zip",
-      "bytes": 50630,
+      "bytes": 50925,
       "inicio": "504b0304"
     }
   ]
