@@ -55,6 +55,12 @@ try {
     await pg.waitForTimeout(500);
     await pg.locator("#assistente").screenshot({ path: `${SAIDA}/${nome}.jpg`, type: "jpeg", quality: 80 }).catch(() => {});
     feitos.push(nome);
+    // tela cheia
+    await pg.getByRole("button", { name: "Abrir em tela cheia" }).first().click().catch(() => {});
+    await pg.waitForTimeout(400);
+    await pg.screenshot({ path: `${SAIDA}/${nome}-tela-cheia.jpg`, type: "jpeg", quality: 80 });
+    await pg.keyboard.press("Escape").catch(() => {});
+    feitos.push(nome + "-tela-cheia");
   }
 
   // Personal (computador)
