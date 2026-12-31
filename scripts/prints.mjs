@@ -44,6 +44,7 @@ try {
   if (await planos.count()) { await planos.screenshot({ path: `${SAIDA}/planos.jpg`, type: "jpeg", quality: 82 }); feitos.push("planos"); }
   const vm = await novaPagina(true);
   await print(vm, "/", "celular-landing");
+  await print(vm, "/reembolso", "celular-reembolso");
   // página inicial inteira (computador e celular) e o assistente público respondendo
   await v.screenshot({ path: `${SAIDA}/landing-completa.jpg`, type: "jpeg", quality: 70, fullPage: true });
   await vm.screenshot({ path: `${SAIDA}/celular-landing-completa.jpg`, type: "jpeg", quality: 70, fullPage: true });
@@ -89,6 +90,8 @@ try {
   await print(p, "/painel/dados/importar", "importar");
   await print(p, "/painel/equipe", "equipe");
   await print(p, "/painel/assistente", "assistente");
+  await print(p, "/painel/anamnese", "anamnese-perguntas");
+  if (hrefAluno) await print(p, `${hrefAluno}/calculos`, "calculos-aluno");
   // pergunta de exemplo no chat do assistente
   await p.getByLabel("Sua pergunta").fill("Quem está atrasado?").catch(() => {});
   await p.getByRole("button", { name: "Perguntar" }).click().catch(() => {});
@@ -107,6 +110,7 @@ try {
   await print(a, "/app/chat", "aluno-chat");
   await print(a, "/app/pagamentos", "aluno-pagamentos");
   await print(a, "/app/perfil", "aluno-perfil");
+  await print(a, "/app/calculadoras", "aluno-calculadoras");
 
   // Personal (celular), para a vitrine
   const m = await novaPagina(true);
