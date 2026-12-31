@@ -106,12 +106,12 @@ Web e PWA hoje, com o app para celular (Capacitor) preparado.
 
 | Plano | Mensal | Anual | Alunos | Usuários da equipe |
 |---|---|---|---|---|
-| Inicial | R$ 29,90 | R$ 299,00 | até 10 | 1 |
-| Básico | R$ 49,90 | R$ 499,00 | até 25 | 1 |
-| **Pro** | R$ 89,90 | R$ 899,00 | até 60 | 3 |
-| Elite | R$ 149,90 | R$ 1.499,00 | ilimitado | 10 |
+| Inicial | R$ 39,90 | R$ 399,00 | até 10 | 1 |
+| Básico | R$ 69,90 | R$ 699,00 | até 25 | 1 |
+| **Pro** | R$ 119,90 | R$ 1.199,00 | até 60 | 3 + Assistente |
+| Elite | R$ 199,90 | R$ 1.999,00 | ilimitado | 10 + Assistente |
 
-Todos os recursos em todos os planos; 30 dias grátis sem cartão; desistência em 7 dias com reembolso integral.
+Todos os módulos em todos os planos (o Assistente do painel entra a partir do Pro); anamnese editável e calculadoras de saúde (IMC, % de gordura, gasto calórico) inclusas; 30 dias grátis sem cartão; desistência em 7 dias com reembolso integral.
 
 ## Assistente e recado de saudade
 
