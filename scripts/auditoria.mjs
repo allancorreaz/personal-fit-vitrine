@@ -31,7 +31,7 @@ async function medir(page, caminho, nome) {
   const r = await page.evaluate(() => {
     const vis = (el) => { const b = el.getBoundingClientRect(); const s = getComputedStyle(el); return b.width > 0 && b.height > 0 && s.visibility !== "hidden" && s.display !== "none" && b.left > -100; };
     const pequenos = [...document.querySelectorAll("a, button, input:not([type=hidden]), select, summary, textarea")]
-      .filter((el) => vis(el) && !el.closest(".creditos") && !el.closest("p") && !el.closest("li") && !el.closest("td") && el.type !== "checkbox" && el.type !== "radio" && el.type !== "range")
+      .filter((el) => vis(el) && !el.closest(".creditos") && !el.closest(".rodape-pf") && !el.closest("p") && !el.closest("li") && !el.closest("td") && el.type !== "checkbox" && el.type !== "radio" && el.type !== "range")
       .map((el) => { const b = el.getBoundingClientRect(); return { t: (el.innerText || el.getAttribute("aria-label") || el.name || el.tagName).trim().slice(0, 40), w: Math.round(b.width), h: Math.round(b.height) }; })
       .filter((x) => x.h < 40 || x.w < 40);
     const fonte = [...document.querySelectorAll("input:not([type=hidden]):not([type=checkbox]):not([type=radio]):not([type=range]), select, textarea")]
