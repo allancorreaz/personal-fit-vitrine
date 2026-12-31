@@ -33,4 +33,5 @@ jobs:
           git add imagens
           git diff --cached --quiet && echo "Sem mudanças" && exit 0
           git commit -m "prints: atualiza telas"
+          git pull --rebase
           git push
