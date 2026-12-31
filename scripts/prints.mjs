@@ -44,12 +44,12 @@ try {
   if (await planos.count()) { await planos.screenshot({ path: `${SAIDA}/planos.jpg`, type: "jpeg", quality: 82 }); feitos.push("planos"); }
   const vm = await novaPagina(true);
   await print(vm, "/", "celular-landing");
-  await print(vm, "/reembolso", "celular-reembolso");
   // página inicial inteira (computador e celular) e o assistente público respondendo
   await v.screenshot({ path: `${SAIDA}/landing-completa.jpg`, type: "jpeg", quality: 70, fullPage: true });
   await vm.screenshot({ path: `${SAIDA}/celular-landing-completa.jpg`, type: "jpeg", quality: 70, fullPage: true });
   feitos.push("landing-completa", "celular-landing-completa");
   for (const [pg, nome] of [[v, "landing-assistente"], [vm, "celular-landing-assistente"]]) {
+    if (!pg.url().endsWith("/")) await pg.goto(BASE + "/", { waitUntil: "networkidle" });
     await pg.getByRole("button", { name: "Tenho 30 alunos, qual plano?" }).first().click().catch(() => {});
     await pg.locator(".balao-pergunta", { hasText: "Tenho 30 alunos" }).first().waitFor({ timeout: 15000 }).catch(() => {});
     await pg.waitForTimeout(500);
@@ -62,6 +62,7 @@ try {
     await pg.keyboard.press("Escape").catch(() => {});
     feitos.push(nome + "-tela-cheia");
   }
+  await print(vm, "/reembolso", "celular-reembolso");
 
   // Personal (computador)
   const p = await novaPagina(false);
