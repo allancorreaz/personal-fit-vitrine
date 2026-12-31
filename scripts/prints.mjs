@@ -44,6 +44,17 @@ try {
   if (await planos.count()) { await planos.screenshot({ path: `${SAIDA}/planos.jpg`, type: "jpeg", quality: 82 }); feitos.push("planos"); }
   const vm = await novaPagina(true);
   await print(vm, "/", "celular-landing");
+  // página inicial inteira (computador e celular) e o assistente público respondendo
+  await v.screenshot({ path: `${SAIDA}/landing-completa.jpg`, type: "jpeg", quality: 70, fullPage: true });
+  await vm.screenshot({ path: `${SAIDA}/celular-landing-completa.jpg`, type: "jpeg", quality: 70, fullPage: true });
+  feitos.push("landing-completa", "celular-landing-completa");
+  for (const [pg, nome] of [[v, "landing-assistente"], [vm, "celular-landing-assistente"]]) {
+    await pg.getByRole("button", { name: "Tenho 30 alunos, qual plano?" }).first().click().catch(() => {});
+    await pg.locator(".balao-pergunta", { hasText: "Tenho 30 alunos" }).first().waitFor({ timeout: 15000 }).catch(() => {});
+    await pg.waitForTimeout(500);
+    await pg.locator("#assistente").screenshot({ path: `${SAIDA}/${nome}.jpg`, type: "jpeg", quality: 80 }).catch(() => {});
+    feitos.push(nome);
+  }
 
   // Personal (computador)
   const p = await novaPagina(false);
