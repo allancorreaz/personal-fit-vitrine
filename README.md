@@ -102,16 +102,21 @@ Web e PWA hoje, com o app para celular (Capacitor) preparado.
 
 ---
 
-## Planos (desde 28/12/2026)
+## Planos (desde 31/12/2026)
 
 | Plano | Mensal | Anual | Alunos | Usuários da equipe |
 |---|---|---|---|---|
-| Inicial | R$ 19,90 | R$ 199,00 | até 8 | 1 |
-| Básico | R$ 34,90 | R$ 349,00 | até 20 | 1 |
-| **Pro** | R$ 59,90 | R$ 599,00 | até 60 | 3 |
-| Elite | R$ 99,90 | R$ 999,00 | ilimitado | 10 |
+| Inicial | R$ 29,90 | R$ 299,00 | até 10 | 1 |
+| Básico | R$ 49,90 | R$ 499,00 | até 25 | 1 |
+| **Pro** | R$ 89,90 | R$ 899,00 | até 60 | 3 |
+| Elite | R$ 149,90 | R$ 1.499,00 | ilimitado | 10 |
 
 Todos os recursos em todos os planos; 30 dias grátis sem cartão; desistência em 7 dias com reembolso integral.
+
+## Assistente e recado de saudade
+
+- **Assistente em Python** (sem IA externa): no painel, resume o dia com o botão para resolver cada item e responde dúvidas e tutoriais; na página inicial, responde sobre funcionalidades, preços e o plano ideal
+- **Recado de saudade**: com 3, 7 e 14 dias sem treino, o aluno recebe sozinho um recado triste e carinhoso no chat do app (e por e-mail); no app aparece o cartão "seu treino sentiu sua falta 😢"
 
 ## Importar e exportar
 
